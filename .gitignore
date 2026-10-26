@@ -1,0 +1,24 @@
+# Everything the pipeline writes, including participant-level PPMI data (never commit)
+outputs/
+# Raw PPMI downloads (PPMI Data Use Agreement: never commit)
+ppmi_raw/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# PPMI data and participant-level pipeline files, wherever they are kept
+# (raw PPMI files are named <name>_<D or DD><Mon><YYYY>.csv)
+*_[0-9][A-Z][a-z][a-z][0-9][0-9][0-9][0-9].csv
+*_[0-9][0-9][A-Z][a-z][a-z][0-9][0-9][0-9][0-9].csv
+ppmi_checkpoint.csv
+split_registry_*.csv
+upsit_c123r_*.csv
+cohort_definition*.csv
+demographics_by_cohort*.csv
+checkpoint/
+cohort/
